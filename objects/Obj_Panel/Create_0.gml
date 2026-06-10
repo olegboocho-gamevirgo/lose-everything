@@ -79,6 +79,7 @@ function start_roll(){
 		
 		video_open("output2.mp4");
 		//alarm[2] = 10
+		 alarm[1] = 220
 		count -= bet
 		rez = array_create(3,0)
 		rez[0] = irandom(3)
