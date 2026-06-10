@@ -1,0 +1,39 @@
+LANGUAGE;ENGLISH;UKRANIAN;RUSSIAN
+name;English;Українська;русский
+
+disclaimer;Disclaimer,\nThis a parody on gambling, not an actual gambling game itself.\n Gambling, drinking and smoking - are not good for you!\nThis game mocks those things.;Дисклеймер\nЦе не азартна гра, а пародія.\nАзартні ігри, алкоголь і куріння - це погано!\nЦя гра їх не заохочує, а висміює.;Дисклеймер\nЭто не азартная игра, а пародия.\nАзартные игры, алкоголь и курение - это плохо!\nДанная игра их не поощряет а высмеивает.
+
+1;Borrow money from a friend?;Позичити гроші в друга?;Одоллжить деньги у друга?;
+2;Borrow money from mother?;Попросити грошей у мами?;Одолжить денег у мамы?;
+3;Borrow money from your mother?;Поросити гроші у своєї мами?;Одолжить денег у своей мамы?;
+4;Bet grandpa's watch?;Закласти дідовий годинник?;Заложить дедушкины часы?;
+5;Microloan on favorable terms?;Мікропозика на вигідних умовах?;Микрозайм на выгодных условиях?;
+6;Microloan on unfavorable terms?;Мікропозика на НЕ вигідних умовах?;Микрозайм на НЕ выгодных условиях?
+7;Steal wallet from a random drunkard?;Вкрасти гаманець того алкаша?;Украсть кошелек того алкаша?;
+8;Bet a wedding ring?;Закласти обручку?;Заложить обручальное кольцо?;
+9;Bet son's PC?;Продати комп'ютер сина?;Продать компютер сына?
+10;Sell Bitcoins?;Продати біткоїни?;Продать биткоины?;
+11;Bet your car?;Продати машину?;Продать машину?;
+12;Bet your kidney?;Продати бруньку?;Продать почку?;
+13;Bet your apartments?;Закласти квартиру?;Заложить квартиру?;
+14;Kill your grandma and get the inheritance?;Вбити бабусю та отримати спадщину?;Убить бабушку и получить наследство?;
+15;Sell your child into slavery?;Продати дочку у рабство?;Продать дочь в рабство?;
+16;Get close with dirty politician and take bribes?;Пролобіювати "вигідний" законопроект?;Пролоббировать "выгодный" законопроект?;
+17;Sell your soul to the Devil?;Продати душу дияволові?;Продать душу дьяволу?;
+18;Congratulations!\nYou lost everything!\nNow you can spend your actual money!\nYou may start from donating to the developer.;Вітаю! Ви програли все!\nТепер ви можете витрачати справжні гроші.\nМожете почати з донату творцю гри.;Поздравляю! Вы проиграли всё!\nТеперь вы можете тратить настоящие деньги.\nМожете начать с доната создателю игры.;
+answer;Now you can go into debt up to;Тепер ви можете увійти в борг до;Теперь вы можете войти в долг до;
+answer2;;Вона порадила вам коктейль "Підняти ставки";Она посоветовала вам коктейль "Поднять ставки";She suggested you a cocktail “Raise bets”
+
+Snacks;Snacks;Закуски;Закуски;
+Snacks2;(select language);(вибір мови);(выбор языка)
+
+cocktails;cocktails;коктейлі;коктейли
+Raise;Raise bets;Підняти ставки;Поднять ставки
+Lower;Lower bets;Опустити ставки;Опустить cтавки
+Hit the musicians;Hit the musicians;Вдарити музикантів;Ударить музыкантов
+Old fashioned;Old fashioned;Олд Фэшн;Олд Фэшн
+Coffee;Coffee & cigarettes;Кава та сигарета;Кофе и сигарета
+Hirosima;Hirosima;Хіросіма;Хиросима
+White Honey;White Honey;Білий мед;Белый мёд
+Green Fairy;Green Fairy;Зелена фея;Зеленая фея
+Yes;Yes;Так;Да
